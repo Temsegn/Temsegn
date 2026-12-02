@@ -76,7 +76,7 @@ I'm always interested in meaningful collaborations, challenging engineering prob
 
 - **Email:** [tommr2323@gmail.com](mailto:tommr2323@gmail.com)
 - **LinkedIn:** [linkedin.com/in/temesgenmarie](https://www.linkedin.com/in/temesgenmarie)
-- **Portfolio:** [temesgenmare.vercel.app](https://temesgenmare.vercel.app)
+- **Portfolio:** [temesgenmare.com](https://temesgenmare.com)
 - **GitHub:** [github.com/Temsegn](https://github.com/Temsegn)
 
 ---
