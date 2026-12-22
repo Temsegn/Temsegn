@@ -130,16 +130,30 @@ My goal is to build software that combines reliable engineering foundations with
 
 ## 📊 GitHub Statistics
 
+\<p align="center">   \<a href="[https://github.com/Temsegn](https://github.com/Temsegn)">     \<img src="[https://github-readme-stats.vercel.app/api?username=Temsegn&show_icons=true&rank_icon=github&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=Temsegn\&show_icons=true\&rank_icon=github\&hide_border=true\&theme=transparent)" height="170" alt="Temesgen's GitHub Statistics" />   \</a>   \<a href="[https://github.com/Temsegn](https://github.com/Temsegn)">     \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Temsegn&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=Temsegn\&layout=compact\&hide_border=true\&theme=transparent)" height="170" alt="Most Used Programming Languages" />   \</a> \</p>
+
+### 📈 Contribution Activity
+
 \<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Temsegn&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=Temsegn\&show_icons=true\&hide_border=true\&theme=transparent)" height="170" alt="GitHub statistics" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Temsegn&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=Temsegn\&layout=compact\&hide_border=true\&theme=transparent)" height="170" alt="Top programming languages" />
+&#x20; \<a href="[https://github.com/Temsegn](https://github.com/Temsegn)">
+&#x20;   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Temsegn&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Temsegn\&theme=github-compact\&hide_border=true\&area=true)" width="100%" alt="GitHub Contribution Activity" />
+&#x20; \</a>
 \</p>
 
-### Contribution Activity
+\<p align="center">
+&#x20; \<a href="[https://github.com/Temsegn?tab=repositories](https://github.com/Temsegn?tab=repositories)">
+&#x20;   \<strong>Explore My Repositories\</strong>
+&#x20; \</a>
+&#x20; \&nbsp; • \&nbsp;
+&#x20; \<a href="[https://github.com/Temsegn?tab=stars](https://github.com/Temsegn?tab=stars)">
+&#x20;   \<strong>Explore My Stars\</strong>
+&#x20; \</a>
+&#x20; \&nbsp; • \&nbsp;
+&#x20; \<a href="[https://github.com/Temsegn](https://github.com/Temsegn)">
+&#x20;   \<strong>View My GitHub Profile\</strong>
+&#x20; \</a>
+\</p>
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Temsegn&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Temsegn\&theme=github-compact\&hide_border=true)" width="100%" alt="GitHub contribution activity graph" /> \</p>
-
-\<p align="center">   \<strong>2,443+ contributions in the last year\</strong>\<br/>   Contributing across 30+ repositories through development and collaboration. \</p>
 
 ---
 
